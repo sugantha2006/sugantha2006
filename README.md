@@ -48,10 +48,10 @@
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,java,html,css,javascript" />
+<img src="https://skillicons.dev/icons?i=python,html,css,javascript" />
 
 ### Frameworks & Tools
-<img src="https://skillicons.dev/icons?i=django,flask,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=django,mysql,git,github,vscode" />
 
 ### Currently Exploring
 <img src="https://skillicons.dev/icons?i=tensorflow,opencv,streamlit" />
